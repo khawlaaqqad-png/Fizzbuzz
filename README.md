@@ -1,7 +1,5 @@
 # FizzBuzz Challenge
 
-I wrote a JavaScript program that prints numbers from 1 to 100.
-
 ## What it does
 
 - If the number is a multiple of **3**, it prints `"Fizz"`
